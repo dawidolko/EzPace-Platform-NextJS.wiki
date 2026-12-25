@@ -28,6 +28,8 @@ docs/                pictures of the README
 | [`src/components/KalkulatorTempa.tsx`](https://github.com/dawidolko/EzPace-Platform-NextJS/blob/main/src/components/KalkulatorTempa.tsx) | The calculator form: distance and target time in, pace and splits out |
 | [`src/components/SiteHeader.tsx`](https://github.com/dawidolko/EzPace-Platform-NextJS/blob/main/src/components/SiteHeader.tsx), [`SiteFooter.tsx`](https://github.com/dawidolko/EzPace-Platform-NextJS/blob/main/src/components/SiteFooter.tsx) | Header and footer |
 
+![The EzPace hero with the headline set on the same ruling as a split table counted back from the finish](https://raw.githubusercontent.com/dawidolko/EzPace-Platform-NextJS/main/docs/screenshots/hero.webp)
+
 ## How a page is made
 
 ```mermaid

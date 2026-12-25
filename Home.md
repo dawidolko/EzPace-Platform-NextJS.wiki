@@ -1,5 +1,7 @@
 # EzPace
 
+![EzPace: a picture of the project above a band with its logo, its name and ezpace.dawidolko.pl](https://raw.githubusercontent.com/wiki/dawidolko/EzPace-Platform-NextJS/images/banner.jpg)
+
 EzPace is a portfolio project: a one-page product site for a running coach, designed as a printed race-day sheet (split tables, a plan ledger and a race bib on manila paper). The premise is that a training plan is counted back from the race date, and the hero shows this literally with a split table that runs from the finish line back to 0 km.
 
 There is no backend and no database. The site is a Next.js static export served by GitHub Pages; the pace calculator runs entirely in the browser.
@@ -14,6 +16,10 @@ There is no backend and no database. The site is a Next.js static export served 
 - CSS-only FAQ using `<details>` and `<summary>`
 - English at `/`, Polish at `/pl/`
 - Self-hosted font subsets with Polish coverage, an accessibility panel, a service worker with an offline fallback and an "Install app" button (PWA)
+
+![The pace calculator showing pace, speed and a split table](https://raw.githubusercontent.com/dawidolko/EzPace-Platform-NextJS/main/docs/screenshots/kalkulator.webp)
+
+![The three training plans as rows of a ledger, led by their length in weeks](https://raw.githubusercontent.com/dawidolko/EzPace-Platform-NextJS/main/docs/screenshots/plany.webp)
 
 ## Code layout
 
